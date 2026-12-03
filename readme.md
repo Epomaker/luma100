@@ -1,0 +1,1 @@
+# Place the `wileless` and `luma100` files together in the `keyboards` directory. You can find the QMK source code here: https://github.com/hangshengkeji/qmk_firmware
